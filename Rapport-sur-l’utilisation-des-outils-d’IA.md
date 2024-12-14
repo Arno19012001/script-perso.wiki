@@ -1,6 +1,6 @@
 **Voici des captures des différents prompt utilisés pour la réalisation du script :**
 
-## 1 er prompt : 
+## 1er prompt : 
 
 ![Capture d'écran 2024-12-14 160024](https://github.com/user-attachments/assets/13fe1848-3d5b-47af-94c8-6bebdd6ddc06)
 
@@ -8,7 +8,7 @@
 
 ![Capture d'écran 2024-12-14 160044](https://github.com/user-attachments/assets/2342e3c9-4b74-40a8-948f-7c2173369dfd)
 
-## 2 ème prompt : 
+## 2ème prompt : 
 
 ![Capture d'écran 2024-12-14 160107](https://github.com/user-attachments/assets/0c75d8b2-fa41-48fe-9d99-8fc3aed7a991)
 
@@ -25,6 +25,10 @@
 ![Capture d'écran 2024-12-14 160233](https://github.com/user-attachments/assets/98933281-7607-4f33-887e-f55ebaf5d3b7)
 
 ![Capture d'écran 2024-12-14 160248](https://github.com/user-attachments/assets/e06e320e-7ac1-43b2-a7ab-97630c875403)
+
+## 3ème prompt : 
+
+
 
 
 
