@@ -28,6 +28,13 @@
 
 ## 3ème prompt : 
 
+![Capture d'écran 2024-12-14 160822](https://github.com/user-attachments/assets/9101a677-0017-4b44-96f6-acf2e19e6902)
+
+### Réponse : 
+
+![Capture d'écran 2024-12-14 160837](https://github.com/user-attachments/assets/cb1d66fb-48cf-4de1-ba56-31329b9b3c39)
+
+
 
 
 
