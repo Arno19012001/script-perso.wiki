@@ -1,38 +1,34 @@
-**Voici des captures des différents prompt utilisés pour la réalisation du script :**
+### Rapport sur l’utilisation des outils d’IA
 
-## 1er prompt : 
+#### Outils Utilisés
 
-![Capture d'écran 2024-12-14 160024](https://github.com/user-attachments/assets/13fe1848-3d5b-47af-94c8-6bebdd6ddc06)
+Dans le cadre de ce projet, deux outils principaux basés sur l’intelligence artificielle ont été utilisés :
+- **ChatGPT** : Cet assistant conversationnel d’OpenAI a été sollicité pour rédiger, corriger et améliorer du code Python. Il a également été utile pour expliquer certains concepts, répondre à des questions précises, et générer de la documentation, comme des fichiers d’instructions pour l’installation et l’utilisation d’un programme.
+- **Copilot** : Intégré à l’environnement PyCharm, cet outil a été utilisé pour suggérer des complétions de code, générer des fonctions basées sur les commentaires, et repérer des erreurs potentielles dans le code.
 
-### Réponse : 
+#### Utilisation des Outils
 
-![Capture d'écran 2024-12-14 160044](https://github.com/user-attachments/assets/2342e3c9-4b74-40a8-948f-7c2173369dfd)
+- **Rédaction et amélioration du code** : ChatGPT a été utilisé pour créer une commande personnalisée (à l’exemple de `do_exit`) et pour corriger des erreurs, comme des conflits de paramètres dans des méthodes. Copilot a été très utile pour des tâches plus automatiques, comme ajouter des imports ou créer des fonctions basées sur des commentaires.
 
-## 2ème prompt : 
+- **Documentation et guides** : Avec ChatGPT, il a été possible de créer rapidement des fichiers d’instructions clairs et structurés, notamment pour expliquer l’installation et l’utilisation d’un programme Python. Cela inclut des guides pour configurer un linter comme Flake8 et utiliser l’interface CLI de manière intuitive.
 
-![Capture d'écran 2024-12-14 160107](https://github.com/user-attachments/assets/0c75d8b2-fa41-48fe-9d99-8fc3aed7a991)
+- **Résolution de bugs** : Lors de l’exécution du programme, des erreurs comme `TypeError` ou des problèmes de syntaxe ont été résolus en collaboration avec ChatGPT, qui a proposé des explications et des correctifs rapides.
 
-### Réponse : 
+#### Expérience et Retours
 
-![Capture d'écran 2024-12-14 160130](https://github.com/user-attachments/assets/6cfd171b-6ee2-43cf-8cb9-9569283e1b4a)
+Ce qui a bien marché :
+- **Interaction naturelle** : Avec ChatGPT, les explications étaient complètes et adaptées. Par exemple, pour corriger une erreur d’implémentation de `do_exit`, les solutions étaient à la fois précises et didactiques.
+- **Accélération du travail** : Les suggestions instantanées de Copilot ont permis de gagner du temps pour les tâches répétitives ou simples.
+- **Support pour la documentation** : ChatGPT a fourni une documentation claire et prête à l’emploi, facilitant la transmission à d’autres utilisateurs.
 
-![Capture d'écran 2024-12-14 160145](https://github.com/user-attachments/assets/14cf2ab5-20fe-4c12-80c4-532e478dae25)
+Ce qui a moins bien marché :
+- **Limites dans la personnalisation** : ChatGPT peut parfois proposer des solutions qui n’adhèrent pas parfaitement au contexte spécifique. Par exemple, la gestion des arguments pour `do_exit` a nécessité plusieurs ajustements avant d’être correcte.
+- **Dépendance au contexte** : Si les instructions ou le code partagé ne sont pas précis, les réponses peuvent manquer de pertinence ou d’exactitude.
 
-![Capture d'écran 2024-12-14 160203](https://github.com/user-attachments/assets/dca5df30-3940-4fb4-beb3-58c84cb003bd)
+#### Conclusion
 
-![Capture d'écran 2024-12-14 160218](https://github.com/user-attachments/assets/a3873eb6-782f-4be4-a910-4165d966e25a)
+L’utilisation combinée de ChatGPT et Copilot a significativement amélioré la qualité et l’efficacité du travail. Ces outils sont complémentaires : l’un excelle dans les interactions complexes et la génération de contenu structué, tandis que l’autre est idéal pour des suggestions rapides et intuitives dans l’éditeur de code. Cependant, une supervision humaine reste indispensable pour valider et ajuster les résultats aux besoins précis du projet.
 
-![Capture d'écran 2024-12-14 160233](https://github.com/user-attachments/assets/98933281-7607-4f33-887e-f55ebaf5d3b7)
-
-![Capture d'écran 2024-12-14 160248](https://github.com/user-attachments/assets/e06e320e-7ac1-43b2-a7ab-97630c875403)
-
-## 3ème prompt : 
-
-![Capture d'écran 2024-12-14 160822](https://github.com/user-attachments/assets/9101a677-0017-4b44-96f6-acf2e19e6902)
-
-### Réponse : 
-
-![Capture d'écran 2024-12-14 160837](https://github.com/user-attachments/assets/cb1d66fb-48cf-4de1-ba56-31329b9b3c39)
 
 
 
