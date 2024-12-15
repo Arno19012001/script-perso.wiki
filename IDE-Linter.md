@@ -44,12 +44,6 @@ PyCharm dispose d’un **linter intégré**, qui peut être configuré selon nos
 2. **Personnalisation** : On peut activer/désactiver certaines inspections, ou utiliser un linter externe comme **Pylint** ou **Flake8** en l'intégrant à PyCharm.
 3. **Support de standards** : Par défaut, PyCharm suit les conventions Python (comme PEP 8), mais on peut configurer des règles spécifiques à notre projet.
 
-#### Exemple :
-Si vous utilisez Pylint dans PyCharm :
-- Vous installez Pylint avec `pip install pylint`.
-- Dans PyCharm, vous configurez Pylint comme l’interpréteur ou l’outil externe.
-- Il souligne les erreurs directement dans l’éditeur, vous offrant des suggestions.
-
 ---
 
 ### Résumé
