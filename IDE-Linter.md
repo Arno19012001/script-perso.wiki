@@ -1,6 +1,16 @@
 # Acquis d'apprentissage visé : PY1.4-IDE
 
-Malheureusement je n'ai pas réussi à installer un autre linter comme pylint ou flake8 pourtant j'ai essayé plusieurs fois. Je dois surement mal configurer quelque chose après l'avoir installé dans le terminal. Heureusement Pycharm dispose d'un linter intégré. Je propose quand même cette petite synthèse sur les concepts de IDE et linter pour montrer que j'ai bien compris les 2 concepts.
+J'ai installé et utilisé linter flake8 il  m'a permis d'améliorer mon code et de minimiser les erreurs présentes dedans.
+
+## Première utilisation : 
+
+![Capture d'écran 2024-12-15 153215](https://github.com/user-attachments/assets/c91385ca-8938-488c-be21-9539c266544a)
+
+## Deuxième utilisation : 
+
+![Capture d'écran 2024-12-15 153653](https://github.com/user-attachments/assets/14d7d788-2388-4f51-acd5-e989139a1449)
+
+On peut voir que le nombre d'erreurs a nettement diminué.
 
 ### Qu'est-ce qu'un IDE ?
 
